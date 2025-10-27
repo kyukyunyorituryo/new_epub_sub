@@ -102,7 +102,7 @@ var getQueryVars = function() {
           <hr />
           <Share
             title={freetitle}
-            url={``}
+            url={`${data.site.siteMetadata.siteUrl}${location.search}`}
           />
           <footer>
             <Bio />
