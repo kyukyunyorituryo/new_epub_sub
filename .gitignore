@@ -57,6 +57,8 @@ typings/
 # gatsby files
 .cache/
 public
+content/json/
+static/json/
 
 # Mac files
 .DS_Store
